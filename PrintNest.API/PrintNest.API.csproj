@@ -10,4 +10,9 @@
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.15" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\PrintNest.Application\PrintNest.Application.csproj" />
+    <ProjectReference Include="..\PrintNest.Infrastructure\PrintNest.Infrastructure.csproj" />
+  </ItemGroup>
+
 </Project>
